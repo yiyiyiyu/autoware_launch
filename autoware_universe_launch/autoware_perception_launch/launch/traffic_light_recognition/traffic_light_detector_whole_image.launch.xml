@@ -9,7 +9,7 @@
   <arg name="input/vector_map" default="/map/vector_map"/>
   <arg name="input/route" default="/planning/mission_planning/route"/>
 
-  <arg name="data_path" default="$(env HOME)/autoware_data/ml_models" description="packages data and artifacts directory path"/>
+  <arg name="data_path" default="$(env HOME)/ros2/autoware/autoware_data/ml_models" description="packages data and artifacts directory path"/>
   <arg name="map_based_detector_param_path" default="$(find-pkg-share autoware_traffic_light_map_based_detector)/config/traffic_light_map_based_detector.param.yaml"/>
   <arg name="whole_image_detector_param_path" default="$(var perception_config_dir)/traffic_light_recognition/tensorrt_yolox/yolox_traffic_light_detector.param.yaml"/>
   <arg name="car_classifier_param_path" default="$(var perception_config_dir)/traffic_light_recognition/traffic_light_classifier/car_traffic_light_classifier.param.yaml"/>

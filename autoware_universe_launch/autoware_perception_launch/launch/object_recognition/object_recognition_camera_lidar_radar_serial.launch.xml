@@ -21,7 +21,7 @@
   <arg name="lidar_short_range_detection_model_type" default="centerpoint_short_range" description="options: `centerpoint_short_range`">
     <choice value="centerpoint_short_range"/>
   </arg>
-  <arg name="data_path" default="$(env HOME)/autoware_data/ml_models" description="packages data and artifacts directory path"/>
+  <arg name="data_path" default="$(env HOME)/ros2/autoware/autoware_data/ml_models" description="packages data and artifacts directory path"/>
   <arg name="bevfusion_model_path" default="$(var data_path)/bevfusion"/>
   <arg name="pointpainting_model_path" default="$(var data_path)/image_projection_based_fusion"/>
   <arg name="camera_2d_detector/model_path" default="$(var data_path)/tensorrt_yolox/yolox-sPlus-opt-pseudoV2-T4-960x960-T4-seg16cls.onnx"/>

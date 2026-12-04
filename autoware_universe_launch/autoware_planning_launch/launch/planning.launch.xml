@@ -22,7 +22,7 @@
   <arg name="vehicle_param_file" default="$(find-pkg-share $(var vehicle_model)_description)/config/vehicle_info.param.yaml"/>
 
   <!-- Artifacts -->
-  <arg name="data_path" default="$(env HOME)/autoware_data/ml_models" description="packages data and artifacts directory path"/>
+  <arg name="data_path" default="$(env HOME)/ros2/autoware/autoware_data/ml_models" description="packages data and artifacts directory path"/>
 
   <!-- Config tree -->
   <let name="planning_config_dir" value="$(find-pkg-share $(var planning_config_pkg))/config"/>

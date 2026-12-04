@@ -9,14 +9,14 @@ variables:
   - name: vehicle_model
     value: sample_vehicle
   - name: data_path
-    value: $(env HOME)/autoware_data/ml_models
+    value: $(env HOME)/ros2/autoware/autoware_data/ml_models
   - name: lanelet2_map_file
     value: lanelet2_map.osm
   - name: pointcloud_map_file
     value: pointcloud_map.pcd
   # environment variables
   - name: map_path
-    value: $(env HOME)/autoware_data/maps/sample-map-rosbag
+    value: $(env HOME)/ros2/autoware/autoware_data/maps/sample-map-rosbag
   - name: check_external_emergency_heartbeat
     value: false
 
@@ -654,7 +654,7 @@ E2ESimulation:
   override:
     variables:
       - name: map_path
-        value: $(env HOME)/autoware_data/maps/nishishinjuku_autoware_map
+        value: $(env HOME)/ros2/autoware/autoware_data/maps/nishishinjuku_autoware_map
     parameter_sets:
       - e2e_simulation.parameter_set
     components:
